@@ -15,11 +15,11 @@
   <tr>
     <td colspan="2"></td>
     <td align="center" class="toolbar">
-      <a href="http://www.instructores.azc.uam.mx">Principal</a>
-      | <a HREF="http://www.instructores.azc.uam.mx/mision.html">Misión</a>
-      | <a HREF="http://www.instructores.azc.uam.mx/vision.html">Visión</a>
-      | <a HREF="http://www.instructores.azc.uam.mx/casosexito.html">Casos de exito</a>
-      | <a HREF="http://www.instructores.azc.uam.mx/contacto.html">Contactanos</a>
+      <a href="#">Principal</a>
+      | <a HREF="#">Proyectos</a>
+      | <a HREF="#">Tutores</a>
+      | <a HREF="#">Recursos</a>
+      | <a HREF="#">Perfil</a>
     </td>
   </tr>
 
