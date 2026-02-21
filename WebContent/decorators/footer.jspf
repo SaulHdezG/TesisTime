@@ -1,0 +1,17 @@
+<table border="0" width="100%">
+	<tr>
+		<td rowspan="3" width="175" height="21"></td>
+
+		<td align="center" width="625" height="5"><img
+			src="<%=request.getContextPath()%>/img/bar.png" height="5"
+			width="625"></td>
+	</tr>
+
+	<tr>
+		<td class="legal"><br> <small> <strong>TesisTime</strong>
+				Copyright (c). Derechos Reservados. <a href="#">Privacidad</a>
+				<a href="
+			#">Términos</a>
+		</small></td>
+	</tr>
+</table>

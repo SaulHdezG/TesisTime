@@ -1,0 +1,33 @@
+<table border="0" cellspacing="0" cellpadding=0 width="100%" >
+  <tr>
+    <td align="center" width="160">
+      <img src="<%=request.getContextPath()%>/img/CODEMOBILELOGO2.png"
+         height="100" width="158">
+    </td>
+
+    <td width="15"></td>
+
+    <td align="center" valign="middle" width="625" height="40">
+      <h1 class="title">Tesis Time</h1>
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2"></td>
+    <td align="center" class="toolbar">
+      <a href="#">Principal</a>
+      | <a HREF="#">Proyectos</a>
+      | <a HREF="#">Tutores</a>
+      | <a HREF="#">Recursos</a>
+      | <a HREF="#">Perfil</a>
+    </td>
+  </tr>
+
+  <tr>
+      <td colspan="2"></td>
+      <td align="center" valign="middle" width="625" height="10"><img
+        src="<%=request.getContextPath()%>/img/bar.png"
+        height="5" width="625"></td>
+  </tr>
+
+</table>
